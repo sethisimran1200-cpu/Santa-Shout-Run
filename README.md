@@ -19,16 +19,17 @@
 ╚══════════════════════════════════════════════════════════════════╝
 ```
 
-Team
-USN	Name	Role
-2392608080	Simran Sagar Sethi	Leader
-2392608235	Harini S	Member
-2392608088	Harinanda V Nair	Member
-2392608079	Akshita Rai	Member
+<p align="center">
+  <b>🎅 DON'T JUST PLAY THE GAME. SHOUT YOUR WAY THROUGH IT. 🎄</b>
+</p>
 
-\<p align="center">   \<b>🎅 DON'T JUST PLAY THE GAME. SHOUT YOUR WAY THROUGH IT. 🎄\</b> \</p>
-
-\<p align="center">   \<a href="https://sethisimran1200-cpu.github.io/Santa-Shout-Run/">🎮 PLAY LIVE\</a>   \&nbsp; • \&nbsp;   \<a href="#-the-concept">EXPLORE THE PROJECT\</a>   \&nbsp; • \&nbsp;   \<a href="#-technology-stack">TECH STACK\</a> \</p>
+<p align="center">
+  <a href="https://sethisimran1200-cpu.github.io/Santa-Shout-Run/">🎮 PLAY LIVE</a>
+  &nbsp; • &nbsp;
+  <a href="#-the-concept">EXPLORE THE PROJECT</a>
+  &nbsp; • &nbsp;
+  <a href="#-technology-stack">TECH STACK</a>
+</p>
 
 ---
 
@@ -53,7 +54,18 @@ Unlike conventional keyboard-driven games, Santa Shout Run experiments with voic
 
 > THE IDEA: Turn the human voice into a game controller.
 
-# `02 // THE EXPERIMENT`
+# `02 // TEAM // THE BUILDERS`
+
+Every great project is powered by a team. Meet the people behind Santa Shout Run.
+
+| STUDENT ID | TEAM MEMBER | ROLE |
+|---|---|---|
+| 2392608080 | **Simran Sagar Sethi** | Team Leader |
+| 2392608235 | **Harini S** | Member |
+| 2392608088 | **Harinanda V Nair** | Member |
+| 2392608079 | **Akshita Rai** | Member |
+
+# `03 // THE EXPERIMENT`
 
 ## WHAT IF YOUR VOICE WAS THE CONTROLLER?
 
@@ -82,17 +94,17 @@ The concept connects player input with gameplay mechanics, creating a more natur
                                  SANTA MOVES!
 ```
 
-# `03 // FEATURE MODULES`
+# `04 // FEATURE MODULES`
 
-| MODULE            | DESCRIPTION                                   |
-| ----------------- | --------------------------------------------- |
-| `VOICE_INPUT`     | Captures player input through the microphone. |
-| `AUDIO_CONTROL`   | Processes audio or voice signals.             |
-| `MOVEMENT_ENGINE` | Handles Santa's movement and jumping.         |
-| `OBSTACLE_SYSTEM` | Manages obstacle navigation.                  |
-| `GAME_LOOP`       | Controls continuous gameplay.                 |
-| `SCORING_SYSTEM`  | Tracks player performance.                    |
-| `VISUAL_ENGINE`   | Creates the festive gaming environment.       |
+| MODULE | DESCRIPTION |
+|---|---|
+| `VOICE_INPUT` | Captures player input through the microphone. |
+| `AUDIO_CONTROL` | Processes audio or voice signals. |
+| `MOVEMENT_ENGINE` | Handles Santa's movement and jumping. |
+| `OBSTACLE_SYSTEM` | Manages obstacle navigation. |
+| `GAME_LOOP` | Controls continuous gameplay. |
+| `SCORING_SYSTEM` | Tracks player performance. |
+| `VISUAL_ENGINE` | Creates the festive gaming environment. |
 
 ### CORE HIGHLIGHTS
 
@@ -103,7 +115,7 @@ The concept connects player input with gameplay mechanics, creating a more natur
 - ⚡ Interactive character movement.
 - 🌐 Browser-based accessibility.
 
-# `04 // GAME ARCHITECTURE`
+# `05 // GAME ARCHITECTURE`
 
 ```text
                   ┌─────────────────────┐
@@ -135,7 +147,7 @@ The concept connects player input with gameplay mechanics, creating a more natur
                   └─────────────────────┘
 ```
 
-# `05 // TECHNOLOGY STACK`
+# `06 // TECHNOLOGY STACK`
 
 ```yaml
 PROJECT:
@@ -157,15 +169,15 @@ DEPLOYMENT:
   hosting: Static Web Hosting
 ```
 
-| TECHNOLOGY         | ROLE                                    |
-| ------------------ | --------------------------------------- |
-| HTML5              | Game structure and interface            |
-| CSS3               | Styling, animations and visual effects  |
-| JavaScript         | Gameplay logic and interaction          |
+| TECHNOLOGY | ROLE |
+|---|---|
+| HTML5 | Game structure and interface |
+| CSS3 | Styling, animations and visual effects |
+| JavaScript | Gameplay logic and interaction |
 | Browser Audio APIs | Microphone and audio input capabilities |
-| GitHub Pages       | Hosting and deployment                  |
+| GitHub Pages | Hosting and deployment |
 
-# `06 // GAME EXECUTION`
+# `07 // GAME EXECUTION`
 
 ## HOW TO PLAY
 
@@ -190,7 +202,7 @@ $ launch santa-shout-run
 
 *Microphone permission and browser support are required for voice interaction.*
 
-# `07 // LIVE DEPLOYMENT`
+# `08 // LIVE DEPLOYMENT`
 
 ```text
 ╔══════════════════════════════════════════════╗
@@ -210,7 +222,7 @@ $ launch santa-shout-run
 
 [**PLAY SANTA SHOUT RUN — LIVE DEMO**](https://sethisimran1200-cpu.github.io/Santa-Shout-Run/)
 
-# `08 // PROJECT ROADMAP`
+# `09 // PROJECT ROADMAP`
 
 ```text
 [ COMPLETED ]
@@ -228,7 +240,7 @@ $ launch santa-shout-run
    └── Expanded gameplay modes
 ```
 
-# `09 // THE VISION`
+# `10 // THE VISION`
 
 Santa Shout Run explores the intersection of **human-computer interaction, creative computing, and browser-based gaming**.
 
@@ -240,7 +252,7 @@ Our objective was not simply to recreate an endless runner, but to experiment wi
 
 ---
 
-# `10 // END OF TRANSMISSION`
+# `11 // END OF TRANSMISSION`
 
 ```text
 ╔══════════════════════════════════════════════════════════════════╗
