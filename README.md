@@ -1,154 +1,131 @@
 ```text
-╔══════════════════════════════════════════════════════════════╗
-║                                                              ║
-║   ███████╗ █████╗ ███╗   ██╗████████╗ █████╗                 ║
-║   ██╔════╝██╔══██╗████╗  ██║╚══██╔══╝██╔══██╗                ║
-║   ███████╗███████║██╔██╗ ██║   ██║   ███████║                ║
-║   ╚════██║██╔══██║██║╚██╗██║   ██║   ██╔══██║                ║
-║   ███████║██║  ██║██║ ╚████║   ██║   ██║  ██║                ║
-║   ╚══════╝╚═╝  ╚═╝╚═╝  ╚═══╝   ╚═╝   ╚═╝  ╚═╝                ║
-║                                                              ║
-║                  S H O U T   R U N                            ║
-║                                                              ║
-║          [ VOICE-POWERED INTERACTIVE GAMING ]                ║
-║                                                              ║
-║       SPEAK  ->  DETECT  ->  CONTROL  ->  SURVIVE             ║
-║                                                              ║
-╚══════════════════════════════════════════════════════════════╝
+╭────────────────────────────────────────────────────────────────╮
+│                                                                │
+│   ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄   │
+│                                                                │
+│       ███████╗ █████╗ ███╗   ██╗████████╗ █████╗               │
+│       ██╔════╝██╔══██╗████╗  ██║╚══██╔══╝██╔══██╗              │
+│       ███████╗███████║██╔██╗ ██║   ██║   ███████║              │
+│       ╚════██║██╔══██║██║╚██╗██║   ██║   ██╔══██║              │
+│       ███████║██║  ██║██║ ╚████║   ██║   ██║  ██║              │
+│       ╚══════╝╚═╝  ╚═╝╚═╝  ╚═══╝   ╚═╝   ╚═╝  ╚═╝              │
+│                                                                │
+│                 S H O U T   R U N                              │
+│                                                                │
+│          A VOICE-POWERED GAMING EXPERIMENT                     │
+│                                                                │
+│   ░▒▓█  HUMAN INPUT  ×  DIGITAL INTERACTION  █▓▒░             │
+│                                                                │
+│   [ MICROPHONE ] ──> [ AUDIO ] ──> [ ACTION ] ──> [ GAME ]    │
+│                                                                │
+╰────────────────────────────────────────────────────────────────╯
 ```
 
-# `01 // SYSTEM OVERVIEW`
+# `// 00. THE EXPERIMENT`
 
-**Santa Shout Run** is a voice-controlled, browser-based endless runner that explores an alternative approach to human-computer interaction through audio-driven gameplay.
+**What if your voice was the controller?**
 
-Moving beyond conventional keyboard-based controls, the project transforms player voice input into in-game actions, creating an interactive gaming experience where sound becomes a control mechanism.
+Santa Shout Run is an interactive, browser-based endless runner that explores voice as an alternative input mechanism for digital gaming.
 
-Set in a Christmas-inspired New York City environment, players guide Santa through obstacles, test their reflexes, and aim for the highest possible score.
+Built using web technologies, the game connects microphone input with real-time gameplay actions, transforming sound into interaction.
 
-`MISSION: MAKE YOUR VOICE THE CONTROLLER.`
+A Christmas-inspired New York City. One running Santa. One unconventional controller — **YOU.**
 
-# `02 // CORE CONCEPT`
+`[ SYSTEM TYPE ]`   Interactive Browser Game  
+`[ INPUT MODE ]`    Voice / Audio  
+`[ ENGINE ]`        JavaScript  
+`[ ENVIRONMENT ]`   Christmas Edition  
+`[ DEPLOYMENT ]`    GitHub Pages
+
+---
+
+## ⟡ 01 / THE CORE IDEA
 
 ```text
-INPUT              PROCESSING             OUTPUT
-  │                     │                    │
-  ▼                     ▼                    ▼
-MICROPHONE  ──────> AUDIO ANALYSIS ──────> GAME ACTION
-                         │
-                         ▼
-                   PLAYER CONTROL
+       HUMAN                         DIGITAL
+         │                              │
+         ▼                              ▼
+    YOUR VOICE  ───────────────>  AUDIO INPUT
+                                        │
+                                        ▼
+                                  INPUT ANALYSIS
+                                        │
+                                        ▼
+                                  ACTION MAPPING
+                                        │
+                                        ▼
+                                   GAME ENGINE
+                                        │
+                                        ▼
+                                  SANTA MOVES!
 ```
 
-The central idea is to experiment with voice as a natural input method for interactive browser gaming.
+## ⟡ 02 / FEATURE ARCHITECTURE
 
-# `03 // FEATURE MODULES`
+`01`  VOICE INTERACTION — Microphone-based player input.
 
-| MODULE | FUNCTION |
-|---|---|
-| `VOICE_INPUT` | Captures microphone input |
-| `AUDIO_CONTROL` | Processes audio or voice signals |
-| `MOVEMENT_ENGINE` | Controls Santa's movement |
-| `OBSTACLE_SYSTEM` | Handles obstacle navigation |
-| `GAME_LOOP` | Manages continuous gameplay |
-| `SCORING_SYSTEM` | Tracks gameplay performance |
-| `VISUAL_ENGINE` | Renders the festive environment |
+`02`  AUDIO PROCESSING — Audio signal handling for gameplay control.
 
-# `04 // TECHNOLOGY STACK`
+`03`  MOVEMENT SYSTEM — Character movement and jumping mechanics.
 
-```text
-[ FRONTEND ]
-    ├── HTML5       -> Interface Structure
-    ├── CSS3        -> Styling & Visual Effects
-    └── JavaScript  -> Game Logic & Interactions
+`04`  OBSTACLE ENGINE — Collision and obstacle navigation.
 
-[ INTERACTION ]
-    └── Browser Audio APIs -> Microphone / Voice Input
+`05`  GAME LOOP — Continuous gameplay and state updates.
 
-[ DEPLOYMENT ]
-    └── GitHub Pages -> Web Hosting
+`06`  VISUAL EXPERIENCE — Festive, Christmas-inspired game environment.
+
+## ⟡ 03 / TECHNOLOGY DNA
+
+```yaml
+project: Santa Shout Run
+category: Interactive Web Gaming
+
+frontend:
+  structure: HTML5
+  styling: CSS3
+  logic: JavaScript
+
+interaction:
+  input: Microphone
+  processing: Browser Audio APIs
+
+deployment:
+  platform: GitHub Pages
 ```
 
-# `05 // GAME EXECUTION`
-
-```text
-INITIALIZE GAME
-       |
-       ▼
-REQUEST MICROPHONE ACCESS
-       |
-       ▼
-CAPTURE PLAYER INPUT
-       |
-       ▼
-PROCESS VOICE / AUDIO SIGNALS
-       |
-       ▼
-MAP INPUT TO GAME ACTIONS
-       |
-       ▼
-CONTROL SANTA
-       |
-       ▼
-AVOID OBSTACLES & MAXIMIZE SCORE
-```
-
-# `06 // HOW TO PLAY`
+## ⟡ 04 / ENTER THE GAME
 
 ```bash
-$ launch santa-shout-run
-$ enable microphone access
-$ start_game()
-$ use_voice_controls()
-$ avoid_obstacles()
-$ maximize_score()
+$ open santa-shout-run
+$ grant microphone_access
+$ initialize_game
+$ activate_voice_controls
+$ start_running
 ```
 
-1. Open the live game in a supported browser.
-2. Allow microphone permission.
-3. Start the game.
-4. Use your voice to control Santa.
-5. Navigate obstacles and aim for your highest score.
+**[ LAUNCH LIVE EXPERIENCE ](PASTE_YOUR_GAME_LINK_HERE)**
 
-# `07 // LIVE DEPLOYMENT`
+## ⟡ 05 / DEVELOPMENT ROADMAP
 
 ```text
-STATUS       : ONLINE
-PLATFORM     : GITHUB PAGES
-ACCESS       : WEB BROWSER
-INTERACTION  : VOICE / MICROPHONE
+[ CURRENT ]  Core browser gameplay
+[ CURRENT ]  Voice-based interaction
+[ FUTURE  ]  Improved input recognition
+[ FUTURE  ]  Additional game environments
+[ FUTURE  ]  Leaderboard and progression
 ```
 
-**PLAY THE GAME:** [INSERT YOUR GITHUB PAGES LINK HERE]
+## ⟡ 06 / THE VISION
 
-# `08 // FUTURE DEVELOPMENT`
+Not every interaction needs a keyboard.
 
-```text
-[ ROADMAP ]
+Santa Shout Run experiments with a more natural form of interaction, bringing voice into browser-based gaming through accessible web technologies.
 
-01. Enhanced voice-input accuracy
-02. Adaptive difficulty progression
-03. Additional playable characters
-04. New environments and game levels
-05. Global leaderboard integration
-06. Improved audio interaction
-```
-
-# `09 // PROJECT VISION`
-
-Santa Shout Run explores the intersection of **creative computing, browser-based gaming, and human-computer interaction**.
-
-The project demonstrates how everyday human input can be transformed into an unconventional digital interaction model using accessible web technologies.
-
-Our goal is simple: make gaming more expressive, interactive, and fun.
+**We didn't just build a game. We experimented with a different way to play.**
 
 ```text
-╔══════════════════════════════════════════════════════════════╗
-║                                                              ║
-║          BUILT WITH CODE. POWERED BY YOUR VOICE.              ║
-║                                                              ║
-║       SANTA SHOUT RUN  //  CHRISTMAS GAMING EDITION           ║
-║                                                              ║
-║              [ END OF TRANSMISSION ]                         ║
-║                                                              ║
-╚══════════════════════════════════════════════════════════════╝
+────────────────────────────────────────────────────────────────
+       SANTA SHOUT RUN  /  CHRISTMAS EDITION
+       SPEAK LOUDER. RUN FURTHER. PLAY DIFFERENT.
+────────────────────────────────────────────────────────────────
 ```
