@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Santa Shout Run</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="topbar">
+        <h1>🎄 Santa Shout Run</h1>
+        <div class="top-tag">❄ CHRISTMAS EDITION ❄</div>
+    </header>
+    <main class="game-layout">
+        <div class="game-box">
+            <canvas id="game" width="800" height="450"></canvas>
+            <div id="screen" class="screen">
+                <div class="screen-card">
+                    <div class="screen-icon">🎅🏻</div>
+                    <p class="eyebrow">A MAGICAL CHRISTMAS ADVENTURE</p>
+                    <h2 id="title">Ready, Santa?</h2>
+                    <p id="message">
+                        Soft sound = walk · Loud sound = jump<br>
+                        Collect gifts and avoid snowmen!
+                    </p>
+                    <button id="start" class="play-btn">▶ START ADVENTURE</button>
+                </div>
+            </div>
+        </div>
+        <section class="control-area">
+            <div class="touch">
+                <button id="walkBtn" class="control-btn walk-btn">
+                    <span>➜</span>
+                    <small>HOLD TO WALK</small>
+                </button>
+                <button id="jumpBtn" class="control-btn jump-btn">
+                    <span>⬆</span>
+                    <small>HOLD TO JUMP</small>
+                </button>
+            </div>
+            <div class="panel">
+                <div class="voice-card">
+                    <span class="control-icon">🎤</span>
+                    <div class="voice-info">
+                        <strong>VOICE CONTROL</strong>
+                        <meter id="level" min="0" max="0.3" value="0"></meter>
+                    </div>
+                </div>
+                <div class="sensitivity-card">
+                    <label for="sens">SENSITIVITY</label>
+                    <input id="sens" type="range" min="0.5" max="4"
+                        step="0.1" value="1">
+                </div>
+             <button id="pause" class="utility-btn">⏸ PAUSE</button>
+                <button id="sound" class="utility-btn">🔊 EFFECTS: ON</button>
+                <button id="music" class="utility-btn">🎵 MUSIC: OFF</button>
+            </div>
+            <p id="micStatus" class="hint"></p>
+        </section>
+        <footer>
+            <span>❄ Soft sound to walk</span>
+            <span>🎁 Collect gifts</span>
+            <span>⬆ Loud sound to jump</span>
+            <span>⌨ Keyboard: → and Space</span>
+        </footer>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
