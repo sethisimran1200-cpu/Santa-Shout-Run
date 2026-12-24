@@ -80,6 +80,30 @@ canvas {
     font-size: clamp(36px, 5vw, 65px);
     margin-bottom: 8px;
 }
+.brand-logo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 12px;
+}
+.brand-mark {
+    width: clamp(65px, 8vw, 95px);
+    height: auto;
+    overflow: visible;
+    filter: drop-shadow(0 5px 8px rgba(0, 0, 0, 0.35));
+}
+.brand-name {
+    margin-top: 5px;
+    color: #ffe27a;
+    font-size: clamp(17px, 2.2vw, 23px);
+    font-weight: 900;
+    letter-spacing: 2px;
+    text-shadow: 0 2px 5px #000;
+}
+.brand-name span {
+    color: #7de3ba;
+}
 .eyebrow {
     color: #7de3ba;
     font-size: 11px;
@@ -91,6 +115,7 @@ canvas {
     font-size: clamp(26px, 4vw, 44px);
     color: #ffe27a;
 }
+
 .screen p {
     line-height: 1.6;
     color: #edf4ff;
@@ -280,6 +305,16 @@ footer {
     .screen-icon {
         font-size: 30px;
         margin: 0;
+    }
+    .brand-mark {
+        width: 48px;
+    }
+    .brand-name {
+        font-size: 14px;
+        margin-top: 2px;
+    }
+    .brand-logo {
+        margin-bottom: 5px;
     }
     .eyebrow {
         font-size: 8px;
