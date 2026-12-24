@@ -103,7 +103,7 @@ $ activate_voice_controls
 $ start_running
 ```
 
-**[ LAUNCH LIVE EXPERIENCE ](PASTE_YOUR_GAME_LINK_HERE)**
+**[ LAUNCH LIVE EXPERIENCE ](https://sethisimran1200-cpu.github.io/Santa-Shout-Run/)**
 
 ## ⟡ 05 / DEVELOPMENT ROADMAP
 
