@@ -21,7 +21,7 @@
 
 \<p align="center">   \<b>🎅 DON'T JUST PLAY THE GAME. SHOUT YOUR WAY THROUGH IT. 🎄\</b> \</p>
 
-\<p align="center">   \<a href="PASTE_YOUR_GITHUB_PAGES_LINK_HERE">🎮 PLAY LIVE\</a>   \&nbsp; • \&nbsp;   \<a href="#-the-concept">EXPLORE THE PROJECT\</a>   \&nbsp; • \&nbsp;   \<a href="#-technology-stack">TECH STACK\</a> \</p>
+\<p align="center">   \<a href="https://sethisimran1200-cpu.github.io/Santa-Shout-Run/">🎮 PLAY LIVE\</a>   \&nbsp; • \&nbsp;   \<a href="#-the-concept">EXPLORE THE PROJECT\</a>   \&nbsp; • \&nbsp;   \<a href="#-technology-stack">TECH STACK\</a> \</p>
 
 ---
 
