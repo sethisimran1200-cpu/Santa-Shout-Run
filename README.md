@@ -26,9 +26,6 @@
 <p align="center">
   <a href="https://sethisimran1200-cpu.github.io/Santa-Shout-Run/">🎮 PLAY LIVE</a>
   &nbsp; • &nbsp;
-  <a href="#-the-concept">EXPLORE THE PROJECT</a>
-  &nbsp; • &nbsp;
-  <a href="#-technology-stack">TECH STACK</a>
 </p>
 
 ---
